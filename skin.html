@@ -29,6 +29,7 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="assets/css/main.css?v=20261102f" />
+		<link rel="stylesheet" href="assets/css/skin-viewer.css?v=1" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		
 		<!-- Google tag (gtag.js) -->
@@ -70,6 +71,16 @@
 									<li><a href="#one" class="button small scrolly">價格參考</a></li>
 									<li><a href="#two" class="button small scrolly">常見問題</a></li>
 								</ul>
+								<div id="viewer3d" hidden>
+									<h2>3D 預覽</h2>
+									<div class="viewer3d-stage"><canvas aria-label="Skin 3D 預覽,左右拖曳旋轉"></canvas></div>
+									<p class="viewer3d-name"></p>
+									<div class="viewer3d-list"></div>
+									<div class="viewer3d-actions">
+										<button type="button" class="button small viewer3d-walk">走走看</button>
+										<button type="button" class="button small viewer3d-reset">回到正面</button>
+									</div>
+								</div>
 								<h2>作品展示</h2><hr>
 								<div class="gallery">
 									<a class="gallery-item" href="images/skin/preview1.jpg"><img alt="Minecraft Skin 作品 1" src="images/skin/preview1.jpg" width="350" height="350"></a>
@@ -199,6 +210,7 @@
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
 			<script src="assets/js/reveal.js?v=20261102f"></script>
+			<script src="assets/js/skin-viewer.js?v=1"></script>
 			<script src="assets/js/gallery.js?v=20261102f"></script>
 
 	</body>
