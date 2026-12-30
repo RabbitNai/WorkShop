@@ -4412,26 +4412,11 @@ input, select, textarea {
 				margin: 0;
 			}
 
-		.price-cards.detailed .price-level {
-			display: flex;
-			gap: 3px;
-		}
-
-			.price-cards.detailed .price-level i {
-				background: rgba(255, 255, 255, 0.15);
-				height: 8px;
-				width: 8px;
-			}
-
-				.price-cards.detailed .price-level i.on {
-					background: #e3c65a;
-				}
-
 		.price-cards.detailed .price-value {
 			color: #ffffff;
 			font-size: 1.3em;
 			font-weight: bold;
-			margin: 0.25em 0 0.4em 0;
+			margin: 0.25em 0 0.9em 0;
 			white-space: nowrap;
 		}
 
@@ -4440,18 +4425,6 @@ input, select, textarea {
 				font-weight: normal;
 				margin-left: 0.4em;
 				opacity: 0.6;
-			}
-
-		.price-cards.detailed ul {
-			flex: 1;
-			font-size: 0.8em;
-			line-height: 1.75;
-			margin: 0 0 1.25em 0;
-			padding-left: 1.2em;
-		}
-
-			.price-cards.detailed ul li {
-				padding-left: 0;
 			}
 
 		.price-cards.detailed .price-order {
@@ -4491,11 +4464,6 @@ input, select, textarea {
 		.price-cards.detailed .price-value small {
 			display: block;
 			margin-left: 0;
-		}
-
-		.price-cards.detailed ul {
-			line-height: 1.6;
-			padding-left: 1em;
 		}
 
 		.price-cards.detailed .price-pic button {
