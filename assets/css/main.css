@@ -4299,3 +4299,207 @@ input, select, textarea {
 		}
 
 	}
+
+/* Detailed price cards (model page) */
+
+	.price-cards.detailed {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+
+		.price-cards.detailed .price-card {
+			min-width: 0;
+			display: flex;
+			flex-direction: column;
+			text-align: left;
+		}
+
+		.price-cards.detailed .price-card.reveal.is-visible:hover,
+		.price-cards.detailed .price-card:not(.reveal):hover {
+			border-color: #8f7ad6;
+			box-shadow: 0 0.9em 1.9em rgba(0, 0, 0, 0.45);
+			transform: translateY(-6px);
+		}
+
+		.price-cards.detailed .price-pic {
+			aspect-ratio: 1;
+			overflow: hidden;
+			position: relative;
+		}
+
+		.price-cards.detailed .price-track {
+			display: flex;
+			height: 100%;
+			overflow-x: auto;
+			scroll-snap-type: x mandatory;
+			scrollbar-width: none;
+		}
+
+			.price-cards.detailed .price-track::-webkit-scrollbar {
+				display: none;
+			}
+
+			/* 每張圖自己裁掉內建的深藍外框。 */
+			.price-cards.detailed .price-track img {
+				clip-path: inset(4.95%);
+				flex: 0 0 100%;
+				height: 100%;
+				object-fit: cover;
+				scroll-snap-align: start;
+				transform: scale(1.11);
+				width: 100%;
+			}
+
+		.price-cards.detailed .price-pic button {
+			background: rgba(20, 14, 36, 0.6);
+			border: 0;
+			border-radius: 50%;
+			box-shadow: none;
+			color: #ffffff !important;
+			font-size: 1em;
+			height: 2em;
+			letter-spacing: 0;
+			line-height: 2em;
+			min-width: 0;
+			padding: 0;
+			position: absolute;
+			top: calc(50% - 1em);
+			width: 2em;
+		}
+
+			.price-cards.detailed .price-pic button.prev {
+				left: 0.4em;
+			}
+
+			.price-cards.detailed .price-pic button.next {
+				right: 0.4em;
+			}
+
+		.price-cards.detailed .price-dots {
+			bottom: 0.5em;
+			display: flex;
+			gap: 6px;
+			justify-content: center;
+			left: 0;
+			pointer-events: none;
+			position: absolute;
+			right: 0;
+		}
+
+			.price-cards.detailed .price-dots i {
+				background: rgba(255, 255, 255, 0.4);
+				border-radius: 50%;
+				height: 7px;
+				width: 7px;
+			}
+
+				.price-cards.detailed .price-dots i.on {
+					background: #ffffff;
+				}
+
+		.price-cards.detailed .price-body {
+			display: flex;
+			flex: 1;
+			flex-direction: column;
+		}
+
+		.price-cards.detailed .price-head {
+			align-items: center;
+			display: flex;
+			justify-content: space-between;
+		}
+
+			.price-cards.detailed .price-head h3 {
+				margin: 0;
+			}
+
+		.price-cards.detailed .price-level {
+			display: flex;
+			gap: 3px;
+		}
+
+			.price-cards.detailed .price-level i {
+				background: rgba(255, 255, 255, 0.15);
+				height: 8px;
+				width: 8px;
+			}
+
+				.price-cards.detailed .price-level i.on {
+					background: #e3c65a;
+				}
+
+		.price-cards.detailed .price-value {
+			color: #ffffff;
+			font-size: 1.3em;
+			font-weight: bold;
+			margin: 0.25em 0 0.4em 0;
+			white-space: nowrap;
+		}
+
+			.price-cards.detailed .price-value small {
+				font-size: 0.6em;
+				font-weight: normal;
+				margin-left: 0.4em;
+				opacity: 0.6;
+			}
+
+		.price-cards.detailed ul {
+			flex: 1;
+			font-size: 0.8em;
+			line-height: 1.75;
+			margin: 0 0 1.25em 0;
+			padding-left: 1.2em;
+		}
+
+			.price-cards.detailed ul li {
+				padding-left: 0;
+			}
+
+		.price-cards.detailed .price-order {
+			border: solid 1px rgba(255, 255, 255, 0.25);
+			border-radius: 2em;
+			color: #ffffff;
+			display: block;
+			font-size: 0.8em;
+			font-weight: bold;
+			padding: 0.5em;
+			text-align: center;
+		}
+
+		.price-cards.detailed .price-card:hover .price-order {
+			background-color: #3b5598;
+			border-color: #3b5598;
+		}
+
+	@media screen and (max-width: 1100px) {
+
+		.price-cards.detailed {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+
+	}
+
+	@media screen and (max-width: 736px) {
+
+		.price-cards.detailed .price-body {
+			padding: 0.75em;
+		}
+
+		.price-cards.detailed .price-value {
+			font-size: 0.95em;
+		}
+
+		.price-cards.detailed .price-value small {
+			display: block;
+			margin-left: 0;
+		}
+
+		.price-cards.detailed ul {
+			line-height: 1.6;
+			padding-left: 1em;
+		}
+
+		.price-cards.detailed .price-pic button {
+			font-size: 0.75em;
+		}
+
+	}
